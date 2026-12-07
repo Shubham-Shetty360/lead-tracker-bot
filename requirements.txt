@@ -1,0 +1,5 @@
+streamlit>=1.40
+pandas>=2.0
+msal>=1.28          # Outlook sign-in
+python-dotenv>=1.0  # reads .env
+anthropic>=0.40     # optional, only for AI action points
