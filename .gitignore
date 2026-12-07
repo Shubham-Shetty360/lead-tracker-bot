@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.env
+.outlook_token.json
+.venv/
+venv/
+reports/
+# Never commit real lead data
+data/*.csv
+!data/sample_*.csv
