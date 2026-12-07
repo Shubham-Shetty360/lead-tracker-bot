@@ -1,0 +1,310 @@
+lead_id,created_date,customer_name,phone,branch,source,loan_amount,status,last_updated,notes
+L0001,2026-11-07,Kavya Patel,9999919600,Dilsukhnagar,Meta Ads,75000,Lost,2026-11-12,Went to competitor
+L0002,2026-11-07,Keerthi Varma,9999937940,Warangal,Meta Ads,120000,Converted,2026-11-12,"Disbursed, happy with rate"
+L0003,2026-11-07,Suresh Varma,9999915594,Kukatpally,Meta Ads,45000,Lost,2026-11-07,"Only enquiry, no need now"
+L0004,2026-11-07,Keerthi Sharma,9999995931,Ameerpet,Google Ads,45000,Visited,2026-12-07,"Gold valued, thinking about it"
+L0005,2026-11-07,Srinivas Chowdary,9999952553,Ameerpet,Referral,190000,Contacted,2026-12-06,"Called, will visit this week"
+L0006,2026-11-07,Prakash Varma,9999948350,Kukatpally,Walk-in,165000,Lost,2026-11-08,Went to competitor
+L0007,2026-11-07,Naveen Naidu,9999976724,Secunderabad,Referral,105000,Converted,2026-11-11,Loan disbursed
+L0008,2026-11-08,Swathi Naidu,9999928710,Vijayawada,Google Ads,90000,Lost,2026-11-11,Went to competitor
+L0009,2026-11-08,Ramesh Chowdary,9999984801,Vijayawada,Walk-in,360000,Lost,2026-11-11,Not reachable
+L0010,2026-11-08,Prakash Reddy,9999948281,Dilsukhnagar,Referral,210000,Converted,2026-11-09,Loan disbursed
+L0011,2026-11-08,Sravani Goud,9999970154,Kukatpally,Meta Ads,170000,Lost,2026-11-08,Went to competitor
+L0012,2026-11-08,Madhavi Rao,9999982278,Warangal,Meta Ads,125000,Contacted,2026-12-02,Asked for documents list
+L0013,2026-11-08,Venkat Sharma,9999965787,Warangal,Google Ads,95000,Lost,2026-11-12,Went to competitor
+L0014,2026-11-08,Naresh Naidu,9999901031,Dilsukhnagar,Meta Ads,40000,Converted,2026-11-09,"Disbursed, happy with rate"
+L0015,2026-11-08,Keerthi Kumar,9999999737,Kukatpally,Meta Ads,280000,Lost,2026-11-09,Went to competitor
+L0016,2026-11-08,Prakash Reddy,9999910651,Vijayawada,Meta Ads,175000,Lost,2026-11-11,Went to competitor
+L0017,2026-11-08,Prakash Naidu,9999917810,Secunderabad,Meta Ads,365000,Lost,2026-11-10,Went to competitor
+L0018,2026-11-08,Venkat Varma,9999902606,Kukatpally,Website,185000,Lost,2026-11-11,Not reachable
+L0019,2026-11-08,Venkat Sharma,9999930980,Vijayawada,Meta Ads,220000,Visited,2026-12-07,"Gold valued, thinking about it"
+L0020,2026-11-08,Anjali Patel,9999912191,Secunderabad,Meta Ads,170000,Lost,2026-11-09,Not reachable
+L0021,2026-11-08,Sravani Rao,9999969985,Warangal,Meta Ads,185000,Lost,2026-11-08,Went to competitor
+L0022,2026-11-09,Prakash Goud,9999910799,Secunderabad,Meta Ads,80000,Lost,2026-11-11,Went to competitor
+L0023,2026-11-09,Pooja Goud,9999942784,Warangal,Google Ads,355000,Lost,2026-11-09,Went to competitor
+L0024,2026-11-09,Mahesh Sharma,9999911824,Warangal,Walk-in,200000,Converted,2026-11-09,Loan disbursed
+L0025,2026-11-09,Madhavi Sharma,9999901640,Kukatpally,Walk-in,20000,Lost,2026-11-13,Not reachable
+L0026,2026-11-09,Prakash Patel,9999968011,Vijayawada,Referral,115000,Contacted,2026-12-05,"Called, will visit this week"
+L0027,2026-11-09,Anjali Sharma,9999950533,Warangal,Referral,85000,Lost,2026-11-10,Not reachable
+L0028,2026-11-09,Divya Kumar,9999960256,Secunderabad,Referral,175000,Contacted,2026-12-07,Asked for documents list
+L0029,2026-11-09,Madhavi Naidu,9999937543,Vijayawada,Meta Ads,160000,Converted,2026-11-15,Loan disbursed
+L0030,2026-11-09,Srinivas Goud,9999986850,Secunderabad,Walk-in,90000,Converted,2026-11-15,"Disbursed, happy with rate"
+L0031,2026-11-09,Swathi Goud,9999969816,Dilsukhnagar,Meta Ads,385000,Converted,2026-11-12,Loan disbursed
+L0032,2026-11-09,Keerthi Naidu,9999956159,Vijayawada,Meta Ads,220000,Lost,2026-11-15,"Only enquiry, no need now"
+L0033,2026-11-10,Naveen Varma,9999948236,Dilsukhnagar,Walk-in,260000,Lost,2026-11-13,"Only enquiry, no need now"
+L0034,2026-11-10,Keerthi Reddy,9999944369,Kukatpally,Walk-in,225000,Lost,2026-11-13,Not reachable
+L0035,2026-11-10,Divya Rao,9999948951,Vijayawada,Google Ads,170000,Lost,2026-11-16,"Only enquiry, no need now"
+L0036,2026-11-10,Madhavi Rao,9999976936,Kukatpally,Meta Ads,335000,Lost,2026-11-11,Not reachable
+L0037,2026-11-10,Pooja Kumar,9999987083,Vijayawada,Meta Ads,95000,Contacted,2026-12-06,Asked for documents list
+L0038,2026-11-10,Sravani Patel,9999968727,Secunderabad,Meta Ads,305000,Visited,2026-12-06,Comparing with other lenders
+L0039,2026-11-10,Pooja Sharma,9999971434,Vijayawada,Referral,230000,Converted,2026-11-13,"Disbursed, happy with rate"
+L0040,2026-11-11,Venkat Rao,9999966587,Kukatpally,Meta Ads,285000,Lost,2026-11-12,Went to competitor
+L0041,2026-11-11,Rahul Varma,9999970546,Secunderabad,Meta Ads,285000,Lost,2026-11-16,"Only enquiry, no need now"
+L0042,2026-11-11,Pooja Sharma,9999967065,Warangal,Walk-in,275000,Lost,2026-11-14,"Only enquiry, no need now"
+L0043,2026-11-11,Naresh Reddy,9999916272,Secunderabad,Meta Ads,50000,Contacted,2026-12-06,Asked for documents list
+L0044,2026-11-11,Ramesh Sharma,9999964170,Kukatpally,Google Ads,365000,Lost,2026-11-17,Went to competitor
+L0045,2026-11-11,Anjali Reddy,9999933092,Dilsukhnagar,Website,170000,Lost,2026-11-17,Went to competitor
+L0046,2026-11-11,Srinivas Goud,9999929912,Ameerpet,Google Ads,215000,Lost,2026-11-14,Went to competitor
+L0047,2026-11-11,Venkat Rao,9999993149,Dilsukhnagar,Google Ads,95000,Lost,2026-11-14,"Only enquiry, no need now"
+L0048,2026-11-11,Suresh Patel,9999950671,Dilsukhnagar,Referral,295000,Lost,2026-11-13,Not reachable
+L0049,2026-11-11,Ajay Sharma,9999998776,Secunderabad,Walk-in,395000,Lost,2026-11-12,Not reachable
+L0050,2026-11-11,Prakash Naidu,9999979965,Kukatpally,Meta Ads,35000,Contacted,2026-12-06,Asked for documents list
+L0051,2026-11-11,Srinivas Goud,9999949480,Kukatpally,Offline Event,350000,Lost,2026-11-17,Went to competitor
+L0052,2026-11-11,Pooja Chowdary,9999977014,Vijayawada,Meta Ads,160000,Lost,2026-11-17,Not reachable
+L0053,2026-11-11,Keerthi Patel,9999956855,Dilsukhnagar,Walk-in,310000,Lost,2026-11-14,Not reachable
+L0054,2026-11-12,Keerthi Kumar,9999933749,Ameerpet,Meta Ads,355000,Visited,2026-12-07,Comparing with other lenders
+L0055,2026-11-12,Bhavana Reddy,9999982400,Kukatpally,Website,370000,Lost,2026-11-13,Not reachable
+L0056,2026-11-12,Rahul Sharma,9999977752,Kukatpally,Walk-in,50000,Lost,2026-11-12,Not reachable
+L0057,2026-11-12,Madhavi Rao,9999990229,Secunderabad,Offline Event,210000,Converted,2026-11-15,Loan disbursed
+L0058,2026-11-12,Sravani Naidu,9999986774,Ameerpet,Website,395000,Lost,2026-11-16,Not reachable
+L0059,2026-11-12,Venkat Naidu,9999941232,Warangal,Meta Ads,370000,Converted,2026-11-12,Loan disbursed
+L0060,2026-11-12,Bhavana Reddy,9999934471,Secunderabad,Meta Ads,165000,Lost,2026-11-15,Not reachable
+L0061,2026-11-12,Kavya Patel,9999932421,Vijayawada,Referral,55000,Lost,2026-11-15,Went to competitor
+L0062,2026-11-12,Prakash Rao,9999974648,Warangal,Referral,365000,Lost,2026-11-14,Not reachable
+L0063,2026-11-12,Naveen Sharma,9999901399,Warangal,Google Ads,30000,Converted,2026-11-17,"Disbursed, happy with rate"
+L0064,2026-11-13,Srinivas Kumar,9999996717,Kukatpally,Referral,240000,Lost,2026-11-16,Not reachable
+L0065,2026-11-13,Harika Chowdary,9999946807,Vijayawada,Meta Ads,75000,Converted,2026-11-15,"Disbursed, happy with rate"
+L0066,2026-11-13,Rahul Patel,9999976038,Ameerpet,Meta Ads,250000,Visited,2026-12-05,Comparing with other lenders
+L0067,2026-11-13,Bhavana Chowdary,9999971093,Ameerpet,Walk-in,120000,Converted,2026-11-14,"Disbursed, happy with rate"
+L0068,2026-11-13,Kavya Chowdary,9999912748,Warangal,Google Ads,190000,Lost,2026-11-19,Not reachable
+L0069,2026-11-13,Ramesh Naidu,9999998214,Secunderabad,Referral,285000,Converted,2026-11-14,"Disbursed, happy with rate"
+L0070,2026-11-14,Naresh Chowdary,9999927875,Ameerpet,Meta Ads,230000,Lost,2026-11-20,"Only enquiry, no need now"
+L0071,2026-11-14,Venkat Naidu,9999996360,Secunderabad,Referral,220000,Lost,2026-11-20,"Only enquiry, no need now"
+L0072,2026-11-14,Mahesh Chowdary,9999902895,Secunderabad,Google Ads,80000,Lost,2026-11-20,Not reachable
+L0073,2026-11-14,Mahesh Rao,9999974596,Secunderabad,Meta Ads,70000,Converted,2026-11-17,"Disbursed, happy with rate"
+L0074,2026-11-14,Madhavi Patel,9999909134,Warangal,Offline Event,165000,Lost,2026-11-19,"Only enquiry, no need now"
+L0075,2026-11-14,Divya Sharma,9999900504,Ameerpet,Meta Ads,245000,Contacted,2026-12-06,Asked for documents list
+L0076,2026-11-14,Divya Kumar,9999921969,Kukatpally,Google Ads,170000,Lost,2026-11-19,Not reachable
+L0077,2026-11-14,Prakash Sharma,9999907482,Kukatpally,Offline Event,65000,Lost,2026-11-16,Not reachable
+L0078,2026-11-14,Srinivas Chowdary,9999943671,Warangal,Offline Event,170000,Lost,2026-11-19,Not reachable
+L0079,2026-11-14,Rahul Varma,9999940909,Warangal,Google Ads,335000,Lost,2026-11-16,Not reachable
+L0080,2026-11-14,Venkat Sharma,9999921047,Kukatpally,Referral,40000,Lost,2026-11-15,"Only enquiry, no need now"
+L0081,2026-11-14,Harika Kumar,9999932858,Kukatpally,Google Ads,340000,Converted,2026-11-16,"Disbursed, happy with rate"
+L0082,2026-11-14,Bhavana Goud,9999917123,Dilsukhnagar,Referral,270000,Visited,2026-12-01,Comparing with other lenders
+L0083,2026-11-14,Prakash Goud,9999949651,Secunderabad,Meta Ads,165000,Converted,2026-11-14,"Disbursed, happy with rate"
+L0084,2026-11-15,Suresh Chowdary,9999946120,Warangal,Walk-in,40000,Converted,2026-11-16,"Disbursed, happy with rate"
+L0085,2026-11-15,Ramesh Chowdary,9999958692,Ameerpet,Website,285000,Converted,2026-11-16,Loan disbursed
+L0086,2026-11-15,Swathi Naidu,9999977351,Warangal,Referral,255000,Lost,2026-11-15,"Only enquiry, no need now"
+L0087,2026-11-15,Venkat Rao,9999971390,Vijayawada,Offline Event,50000,Lost,2026-11-17,Not reachable
+L0088,2026-11-15,Keerthi Naidu,9999993352,Kukatpally,Meta Ads,400000,Contacted,2026-12-07,"Called, will visit this week"
+L0089,2026-11-15,Kavya Reddy,9999920539,Kukatpally,Meta Ads,225000,Visited,2026-12-07,"Gold valued, thinking about it"
+L0090,2026-11-16,Suresh Chowdary,9999975891,Kukatpally,Meta Ads,305000,Contacted,2026-12-05,"Called, will visit this week"
+L0091,2026-11-16,Rahul Reddy,9999976617,Ameerpet,Offline Event,300000,Visited,2026-12-06,"Gold valued, thinking about it"
+L0092,2026-11-16,Srinivas Patel,9999956984,Dilsukhnagar,Offline Event,310000,Lost,2026-11-17,"Only enquiry, no need now"
+L0093,2026-11-16,Keerthi Naidu,9999967365,Ameerpet,Walk-in,310000,Lost,2026-11-22,Not reachable
+L0094,2026-11-16,Srinivas Goud,9999927111,Ameerpet,Google Ads,75000,Lost,2026-11-21,Not reachable
+L0095,2026-11-16,Anjali Patel,9999985165,Vijayawada,Meta Ads,290000,Lost,2026-11-20,"Only enquiry, no need now"
+L0096,2026-11-16,Naresh Patel,9999932731,Dilsukhnagar,Meta Ads,240000,Visited,2026-12-07,Comparing with other lenders
+L0097,2026-11-16,Keerthi Patel,9999909402,Dilsukhnagar,Meta Ads,190000,Visited,2026-12-01,Comparing with other lenders
+L0098,2026-11-17,Mahesh Reddy,9999918366,Kukatpally,Google Ads,310000,Visited,2026-12-07,Comparing with other lenders
+L0099,2026-11-17,Mahesh Kumar,9999990147,Dilsukhnagar,Meta Ads,290000,Contacted,2026-12-07,Asked for documents list
+L0100,2026-11-17,Swathi Varma,9999914978,Secunderabad,Walk-in,215000,Converted,2026-11-17,Loan disbursed
+L0101,2026-11-17,Venkat Kumar,9999944510,Warangal,Meta Ads,335000,Converted,2026-11-19,"Disbursed, happy with rate"
+L0102,2026-11-17,Keerthi Goud,9999916060,Secunderabad,Meta Ads,310000,Lost,2026-11-21,Went to competitor
+L0103,2026-11-17,Harika Sharma,9999916052,Warangal,Offline Event,310000,Lost,2026-11-22,"Only enquiry, no need now"
+L0104,2026-11-17,Harika Varma,9999981645,Ameerpet,Offline Event,160000,Lost,2026-11-18,Not reachable
+L0105,2026-11-17,Ajay Naidu,9999955231,Ameerpet,Referral,110000,Lost,2026-11-21,Not reachable
+L0106,2026-11-17,Suresh Kumar,9999977997,Warangal,Meta Ads,380000,Lost,2026-11-22,"Only enquiry, no need now"
+L0107,2026-11-17,Mahesh Chowdary,9999917744,Warangal,Walk-in,395000,Converted,2026-11-19,Loan disbursed
+L0108,2026-11-17,Anjali Goud,9999941199,Ameerpet,Google Ads,340000,Lost,2026-11-17,Not reachable
+L0109,2026-11-18,Venkat Goud,9999997820,Vijayawada,Google Ads,305000,Visited,2026-12-05,"Gold valued, thinking about it"
+L0110,2026-11-18,Divya Reddy,9999937788,Dilsukhnagar,Referral,120000,Contacted,2026-12-03,Asked for documents list
+L0111,2026-11-18,Sravani Reddy,9999951518,Dilsukhnagar,Google Ads,265000,Lost,2026-11-20,Not reachable
+L0112,2026-11-18,Suresh Kumar,9999954629,Vijayawada,Meta Ads,70000,Contacted,2026-12-06,Asked for documents list
+L0113,2026-11-18,Ajay Rao,9999968505,Vijayawada,Google Ads,215000,Contacted,2026-12-05,"Called, will visit this week"
+L0114,2026-11-18,Pooja Kumar,9999921418,Dilsukhnagar,Website,365000,Visited,2026-12-06,"Gold valued, thinking about it"
+L0115,2026-11-18,Divya Kumar,9999992706,Warangal,Walk-in,250000,Converted,2026-11-19,Loan disbursed
+L0116,2026-11-18,Prakash Naidu,9999983473,Warangal,Website,255000,Lost,2026-11-24,"Only enquiry, no need now"
+L0117,2026-11-18,Ramesh Patel,9999986239,Secunderabad,Offline Event,105000,Lost,2026-11-24,Not reachable
+L0118,2026-11-18,Ajay Rao,9999941247,Secunderabad,Meta Ads,345000,Contacted,2026-12-05,"Called, will visit this week"
+L0119,2026-11-18,Swathi Reddy,9999960685,Ameerpet,Referral,170000,Contacted,2026-12-06,Asked for documents list
+L0120,2026-11-18,Naveen Kumar,9999920472,Dilsukhnagar,Website,320000,Lost,2026-11-18,Not reachable
+L0121,2026-11-18,Mahesh Patel,9999998614,Ameerpet,Walk-in,170000,Converted,2026-11-24,"Disbursed, happy with rate"
+L0122,2026-11-19,Kavya Chowdary,9999998089,Secunderabad,Meta Ads,170000,Visited,2026-12-07,"Gold valued, thinking about it"
+L0123,2026-11-19,Harika Kumar,9999918518,Ameerpet,Meta Ads,365000,Contacted,2026-12-05,"Called, will visit this week"
+L0124,2026-11-19,Srinivas Reddy,9999951531,Secunderabad,Google Ads,390000,Converted,2026-11-21,"Disbursed, happy with rate"
+L0125,2026-11-19,Divya Chowdary,9999972217,Dilsukhnagar,Meta Ads,40000,Lost,2026-11-24,Not reachable
+L0126,2026-11-19,Ajay Varma,9999987403,Kukatpally,Meta Ads,200000,Visited,2026-12-06,Comparing with other lenders
+L0127,2026-11-19,Kavya Goud,9999966765,Ameerpet,Offline Event,135000,Visited,2026-12-06,Comparing with other lenders
+L0128,2026-11-19,Suresh Varma,9999916928,Dilsukhnagar,Walk-in,205000,Visited,2026-12-01,Comparing with other lenders
+L0129,2026-11-20,Harika Kumar,9999975705,Vijayawada,Meta Ads,295000,Lost,2026-11-24,Not reachable
+L0130,2026-11-20,Swathi Patel,9999920297,Ameerpet,Walk-in,40000,Converted,2026-11-23,Loan disbursed
+L0131,2026-11-20,Anjali Kumar,9999975571,Vijayawada,Meta Ads,385000,Lost,2026-11-24,Went to competitor
+L0132,2026-11-20,Kavya Reddy,9999927868,Secunderabad,Google Ads,95000,Lost,2026-11-21,Not reachable
+L0133,2026-11-20,Madhavi Naidu,9999912172,Vijayawada,Referral,300000,Lost,2026-11-22,Went to competitor
+L0134,2026-11-20,Keerthi Patel,9999944225,Dilsukhnagar,Referral,345000,Lost,2026-11-20,Went to competitor
+L0135,2026-11-20,Rahul Goud,9999989578,Kukatpally,Meta Ads,100000,Contacted,2026-12-06,"Called, will visit this week"
+L0136,2026-11-21,Naresh Rao,9999925177,Vijayawada,Meta Ads,350000,Visited,2026-12-06,Comparing with other lenders
+L0137,2026-11-21,Mahesh Varma,9999980182,Warangal,Meta Ads,210000,Contacted,2026-12-01,"Called, will visit this week"
+L0138,2026-11-21,Suresh Sharma,9999938424,Vijayawada,Meta Ads,360000,Lost,2026-11-23,Went to competitor
+L0139,2026-11-21,Divya Goud,9999990010,Kukatpally,Google Ads,385000,Lost,2026-11-22,Not reachable
+L0140,2026-11-21,Madhavi Patel,9999944736,Warangal,Walk-in,210000,Lost,2026-11-21,Not reachable
+L0141,2026-11-21,Prakash Naidu,9999959255,Ameerpet,Meta Ads,240000,Lost,2026-11-24,Not reachable
+L0142,2026-11-21,Pooja Chowdary,9999914732,Dilsukhnagar,Meta Ads,80000,Lost,2026-11-23,Went to competitor
+L0143,2026-11-22,Naveen Goud,9999932787,Warangal,Offline Event,335000,Lost,2026-11-23,Not reachable
+L0144,2026-11-22,Venkat Goud,9999900479,Ameerpet,Google Ads,320000,Visited,2026-12-07,Comparing with other lenders
+L0145,2026-11-22,Swathi Varma,9999950609,Ameerpet,Google Ads,375000,Lost,2026-11-27,Went to competitor
+L0146,2026-11-22,Keerthi Sharma,9999999121,Dilsukhnagar,Google Ads,270000,Converted,2026-11-25,"Disbursed, happy with rate"
+L0147,2026-11-22,Mahesh Naidu,9999998680,Dilsukhnagar,Referral,45000,Lost,2026-11-28,Went to competitor
+L0148,2026-11-22,Sravani Patel,9999925952,Dilsukhnagar,Meta Ads,270000,Visited,2026-12-06,Comparing with other lenders
+L0149,2026-11-22,Naresh Sharma,9999970551,Warangal,Google Ads,285000,Visited,2026-12-02,Comparing with other lenders
+L0150,2026-11-22,Madhavi Sharma,9999999309,Vijayawada,Referral,325000,Contacted,2026-12-05,"Called, will visit this week"
+L0151,2026-11-22,Pooja Reddy,9999991307,Vijayawada,Google Ads,220000,Lost,2026-11-23,Not reachable
+L0152,2026-11-22,Sravani Chowdary,9999902838,Vijayawada,Meta Ads,225000,Lost,2026-11-28,"Only enquiry, no need now"
+L0153,2026-11-23,Naveen Patel,9999954973,Dilsukhnagar,Google Ads,175000,Visited,2026-12-03,Comparing with other lenders
+L0154,2026-11-23,Venkat Chowdary,9999957584,Kukatpally,Google Ads,200000,Visited,2026-12-06,"Gold valued, thinking about it"
+L0155,2026-11-23,Swathi Kumar,9999940415,Warangal,Google Ads,300000,Lost,2026-11-29,"Only enquiry, no need now"
+L0156,2026-11-23,Keerthi Sharma,9999921993,Secunderabad,Meta Ads,175000,Lost,2026-11-25,Went to competitor
+L0157,2026-11-23,Kavya Varma,9999957120,Warangal,Walk-in,370000,Converted,2026-11-23,Loan disbursed
+L0158,2026-11-23,Bhavana Goud,9999940193,Secunderabad,Google Ads,360000,Lost,2026-11-29,"Only enquiry, no need now"
+L0159,2026-11-23,Divya Reddy,9999967240,Ameerpet,Walk-in,25000,Contacted,2026-12-06,Asked for documents list
+L0160,2026-11-23,Prakash Patel,9999987287,Ameerpet,Google Ads,190000,Visited,2026-12-06,"Gold valued, thinking about it"
+L0161,2026-11-23,Srinivas Kumar,9999905493,Dilsukhnagar,Referral,130000,Converted,2026-11-28,"Disbursed, happy with rate"
+L0162,2026-11-23,Kavya Kumar,9999927530,Warangal,Referral,185000,Converted,2026-11-28,"Disbursed, happy with rate"
+L0163,2026-11-23,Naresh Reddy,9999945301,Dilsukhnagar,Meta Ads,315000,Visited,2026-12-03,Comparing with other lenders
+L0164,2026-11-23,Bhavana Rao,9999945933,Vijayawada,Meta Ads,105000,Lost,2026-11-29,Not reachable
+L0165,2026-11-23,Keerthi Chowdary,9999983391,Vijayawada,Meta Ads,355000,Visited,2026-12-06,Comparing with other lenders
+L0166,2026-11-24,Keerthi Patel,9999939822,Ameerpet,Walk-in,225000,Contacted,2026-12-07,Asked for documents list
+L0167,2026-11-24,Ajay Chowdary,9999907286,Kukatpally,Meta Ads,310000,Visited,2026-12-07,"Gold valued, thinking about it"
+L0168,2026-11-24,Srinivas Reddy,9999939106,Vijayawada,Google Ads,240000,Contacted,2026-12-06,"Called, will visit this week"
+L0169,2026-11-24,Anjali Sharma,9999962265,Ameerpet,Google Ads,260000,Contacted,2026-12-06,Asked for documents list
+L0170,2026-11-24,Keerthi Kumar,9999951286,Secunderabad,Offline Event,355000,Lost,2026-11-29,Went to competitor
+L0171,2026-11-24,Prakash Patel,9999968633,Kukatpally,Walk-in,310000,Lost,2026-11-26,Not reachable
+L0172,2026-11-24,Harika Reddy,9999933119,Kukatpally,Meta Ads,40000,Contacted,2026-12-07,Asked for documents list
+L0173,2026-11-24,Anjali Varma,9999973830,Vijayawada,Google Ads,105000,Contacted,2026-12-05,Asked for documents list
+L0174,2026-11-24,Bhavana Kumar,9999983644,Vijayawada,Meta Ads,55000,Visited,2026-12-07,"Gold valued, thinking about it"
+L0175,2026-11-24,Ramesh Patel,9999956624,Secunderabad,Walk-in,260000,Lost,2026-11-26,Went to competitor
+L0176,2026-11-24,Mahesh Chowdary,9999908668,Secunderabad,Referral,355000,Converted,2026-11-26,Loan disbursed
+L0177,2026-11-24,Prakash Goud,9999918304,Dilsukhnagar,Google Ads,260000,Lost,2026-11-24,"Only enquiry, no need now"
+L0178,2026-11-24,Keerthi Naidu,9999973540,Ameerpet,Walk-in,155000,Contacted,2026-12-05,"Called, will visit this week"
+L0179,2026-11-24,Sravani Naidu,9999963854,Ameerpet,Website,260000,Visited,2026-12-07,Comparing with other lenders
+L0180,2026-11-25,Prakash Rao,9999975355,Dilsukhnagar,Walk-in,280000,Converted,2026-11-28,Loan disbursed
+L0181,2026-11-25,Keerthi Varma,9999942353,Kukatpally,Google Ads,260000,Contacted,2026-12-06,"Called, will visit this week"
+L0182,2026-11-25,Madhavi Chowdary,9999972522,Vijayawada,Google Ads,365000,Visited,2026-12-06,Comparing with other lenders
+L0183,2026-11-25,Anjali Rao,9999900623,Warangal,Meta Ads,60000,Contacted,2026-12-03,"Called, will visit this week"
+L0184,2026-11-25,Sravani Chowdary,9999970088,Warangal,Meta Ads,280000,Lost,2026-11-29,Went to competitor
+L0185,2026-11-25,Ajay Varma,9999921182,Vijayawada,Meta Ads,170000,Lost,2026-11-25,Went to competitor
+L0186,2026-11-25,Ramesh Rao,9999956793,Dilsukhnagar,Walk-in,160000,Lost,2026-12-01,Not reachable
+L0187,2026-11-25,Anjali Rao,9999966687,Ameerpet,Walk-in,55000,Lost,2026-12-01,"Only enquiry, no need now"
+L0188,2026-11-25,Naveen Rao,9999980339,Kukatpally,Meta Ads,320000,Converted,2026-11-30,"Disbursed, happy with rate"
+L0189,2026-11-25,Naresh Reddy,9999925039,Ameerpet,Meta Ads,110000,Visited,2026-12-05,Comparing with other lenders
+L0190,2026-11-25,Ramesh Patel,9999956218,Dilsukhnagar,Offline Event,240000,Converted,2026-11-29,Loan disbursed
+L0191,2026-11-25,Sravani Varma,9999950477,Kukatpally,Meta Ads,165000,Visited,2026-12-05,Comparing with other lenders
+L0192,2026-11-25,Ramesh Rao,9999994311,Secunderabad,Google Ads,190000,Lost,2026-11-29,Went to competitor
+L0193,2026-11-25,Swathi Rao,9999910475,Vijayawada,Google Ads,190000,Converted,2026-11-27,Loan disbursed
+L0194,2026-11-26,Harika Rao,9999901581,Secunderabad,Meta Ads,400000,Lost,2026-11-30,"Only enquiry, no need now"
+L0195,2026-11-26,Suresh Patel,9999939826,Secunderabad,Referral,125000,Converted,2026-11-29,Loan disbursed
+L0196,2026-11-26,Harika Sharma,9999964715,Dilsukhnagar,Meta Ads,180000,Lost,2026-11-27,Went to competitor
+L0197,2026-11-26,Kavya Kumar,9999940659,Secunderabad,Walk-in,260000,Lost,2026-11-29,Not reachable
+L0198,2026-11-26,Naveen Naidu,9999975265,Secunderabad,Google Ads,205000,Contacted,2026-12-06,Asked for documents list
+L0199,2026-11-26,Ramesh Goud,9999919398,Kukatpally,Website,135000,Lost,2026-12-02,"Only enquiry, no need now"
+L0200,2026-11-26,Venkat Chowdary,9999941672,Ameerpet,Referral,210000,Visited,2026-12-05,"Gold valued, thinking about it"
+L0201,2026-11-26,Prakash Chowdary,9999996886,Kukatpally,Meta Ads,365000,Visited,2026-12-07,"Gold valued, thinking about it"
+L0202,2026-11-27,Pooja Goud,9999929096,Warangal,Walk-in,230000,Lost,2026-11-27,Not reachable
+L0203,2026-11-27,Ajay Patel,9999999375,Ameerpet,Meta Ads,270000,Lost,2026-12-02,Not reachable
+L0204,2026-11-27,Rahul Chowdary,9999914611,Warangal,Referral,110000,Lost,2026-11-29,Not reachable
+L0205,2026-11-27,Madhavi Rao,9999977514,Secunderabad,Meta Ads,45000,Visited,2026-12-06,"Gold valued, thinking about it"
+L0206,2026-11-27,Pooja Patel,9999928258,Dilsukhnagar,Meta Ads,290000,Contacted,2026-12-02,Asked for documents list
+L0207,2026-11-27,Harika Varma,9999909379,Secunderabad,Meta Ads,290000,Contacted,2026-12-05,Asked for documents list
+L0208,2026-11-27,Suresh Rao,9999982553,Kukatpally,Meta Ads,310000,Lost,2026-12-03,Went to competitor
+L0209,2026-11-27,Sravani Varma,9999996915,Secunderabad,Meta Ads,245000,Lost,2026-11-29,Not reachable
+L0210,2026-11-27,Naresh Rao,9999925134,Vijayawada,Walk-in,90000,Lost,2026-12-01,Went to competitor
+L0211,2026-11-27,Mahesh Varma,9999962782,Kukatpally,Google Ads,375000,Lost,2026-12-01,Went to competitor
+L0212,2026-11-27,Anjali Goud,9999907236,Kukatpally,Google Ads,375000,Converted,2026-12-01,"Disbursed, happy with rate"
+L0213,2026-11-28,Divya Rao,9999990340,Secunderabad,Walk-in,195000,Lost,2026-12-01,Went to competitor
+L0214,2026-11-28,Ajay Rao,9999991485,Kukatpally,Google Ads,365000,Visited,2026-12-05,"Gold valued, thinking about it"
+L0215,2026-11-28,Pooja Sharma,9999907451,Secunderabad,Referral,300000,Lost,2026-11-28,Went to competitor
+L0216,2026-11-28,Swathi Varma,9999929233,Kukatpally,Referral,55000,Converted,2026-12-02,"Disbursed, happy with rate"
+L0217,2026-11-28,Bhavana Sharma,9999994812,Warangal,Google Ads,280000,Lost,2026-12-03,Went to competitor
+L0218,2026-11-28,Mahesh Goud,9999936729,Vijayawada,Website,190000,Converted,2026-11-29,"Disbursed, happy with rate"
+L0219,2026-11-28,Ajay Sharma,9999957759,Ameerpet,Google Ads,20000,Lost,2026-12-01,"Only enquiry, no need now"
+L0220,2026-11-28,Keerthi Varma,9999936374,Secunderabad,Meta Ads,225000,Visited,2026-12-07,Comparing with other lenders
+L0221,2026-11-28,Naveen Reddy,9999901701,Warangal,Meta Ads,120000,Lost,2026-12-01,Not reachable
+L0222,2026-11-28,Bhavana Kumar,9999941541,Secunderabad,Google Ads,255000,Lost,2026-11-29,"Only enquiry, no need now"
+L0223,2026-11-28,Pooja Varma,9999911037,Kukatpally,Offline Event,65000,Converted,2026-11-30,Loan disbursed
+L0224,2026-11-28,Naveen Rao,9999962713,Warangal,Google Ads,265000,Contacted,2026-12-07,"Called, will visit this week"
+L0225,2026-11-29,Mahesh Kumar,9999918909,Dilsukhnagar,Meta Ads,125000,Contacted,2026-12-04,Asked for documents list
+L0226,2026-11-29,Sravani Chowdary,9999931121,Kukatpally,Google Ads,395000,Lost,2026-12-02,"Only enquiry, no need now"
+L0227,2026-11-29,Srinivas Rao,9999938999,Secunderabad,Google Ads,200000,Lost,2026-11-30,"Only enquiry, no need now"
+L0228,2026-11-29,Sravani Patel,9999936403,Vijayawada,Meta Ads,335000,Contacted,2026-12-05,Asked for documents list
+L0229,2026-11-29,Rahul Goud,9999952696,Secunderabad,Meta Ads,250000,Contacted,2026-12-05,"Called, will visit this week"
+L0230,2026-11-29,Srinivas Naidu,9999900684,Ameerpet,Referral,340000,Converted,2026-11-29,"Disbursed, happy with rate"
+L0231,2026-11-29,Sravani Kumar,9999941418,Secunderabad,Google Ads,150000,Converted,2026-12-03,Loan disbursed
+L0232,2026-11-30,Harika Naidu,9999903161,Warangal,Meta Ads,310000,Contacted,2026-12-05,"Called, will visit this week"
+L0233,2026-11-30,Rahul Kumar,9999902758,Vijayawada,Meta Ads,350000,Contacted,2026-12-07,Asked for documents list
+L0234,2026-11-30,Kavya Reddy,9999956481,Kukatpally,Meta Ads,185000,Visited,2026-12-05,"Gold valued, thinking about it"
+L0235,2026-11-30,Naresh Kumar,9999952419,Warangal,Google Ads,90000,Lost,2026-12-06,Went to competitor
+L0236,2026-11-30,Anjali Chowdary,9999956220,Ameerpet,Walk-in,370000,Converted,2026-12-01,"Disbursed, happy with rate"
+L0237,2026-11-30,Srinivas Rao,9999995180,Kukatpally,Meta Ads,130000,Lost,2026-12-02,Went to competitor
+L0238,2026-11-30,Bhavana Sharma,9999951870,Ameerpet,Referral,255000,Contacted,2026-12-06,"Called, will visit this week"
+L0239,2026-11-30,Swathi Chowdary,9999938320,Dilsukhnagar,Meta Ads,280000,Contacted,2026-12-04,"Called, will visit this week"
+L0240,2026-11-30,Rahul Varma,9999941383,Dilsukhnagar,Meta Ads,285000,Contacted,2026-12-05,Asked for documents list
+L0241,2026-11-30,Pooja Patel,9999965719,Kukatpally,Website,80000,Contacted,2026-12-07,"Called, will visit this week"
+L0242,2026-11-30,Harika Kumar,9999934456,Secunderabad,Walk-in,225000,Converted,2026-11-30,"Disbursed, happy with rate"
+L0243,2026-11-30,Naresh Rao,9999921277,Kukatpally,Google Ads,220000,Converted,2026-12-01,"Disbursed, happy with rate"
+L0244,2026-11-30,Bhavana Chowdary,9999941124,Dilsukhnagar,Meta Ads,45000,Contacted,2026-12-04,"Called, will visit this week"
+L0245,2026-11-30,Swathi Varma,9999980442,Dilsukhnagar,Referral,35000,Converted,2026-12-01,"Disbursed, happy with rate"
+L0246,2026-12-01,Prakash Rao,9999921003,Warangal,Google Ads,100000,Contacted,2026-12-07,"Called, will visit this week"
+L0247,2026-12-01,Suresh Sharma,9999910137,Dilsukhnagar,Referral,100000,Converted,2026-12-06,Loan disbursed
+L0248,2026-12-01,Prakash Reddy,9999929667,Dilsukhnagar,Offline Event,35000,New,2026-12-07,"Interested, asked about interest rate"
+L0249,2026-12-01,Divya Sharma,9999947209,Kukatpally,Walk-in,175000,Contacted,2026-12-07,Asked for documents list
+L0250,2026-12-01,Suresh Sharma,9999962638,Warangal,Google Ads,175000,Visit Scheduled,2026-12-07,Visit fixed
+L0251,2026-12-01,Keerthi Chowdary,9999959856,Vijayawada,Website,190000,Contacted,2026-12-06,"Called, will visit this week"
+L0252,2026-12-01,Srinivas Reddy,9999978593,Warangal,Meta Ads,120000,Contacted,2026-12-07,"Called, will visit this week"
+L0253,2026-12-01,Anjali Naidu,9999996522,Kukatpally,Meta Ads,170000,Contacted,2026-12-05,Asked for documents list
+L0254,2026-12-01,Rahul Goud,9999999293,Vijayawada,Referral,335000,Contacted,2026-12-05,Asked for documents list
+L0255,2026-12-01,Pooja Naidu,9999908705,Ameerpet,Meta Ads,145000,New,2026-12-07,
+L0256,2026-12-01,Rahul Kumar,9999992185,Kukatpally,Meta Ads,65000,Lost,2026-12-01,Not reachable
+L0257,2026-12-01,Kavya Goud,9999945226,Vijayawada,Walk-in,330000,Visit Scheduled,2026-12-05,Coming with gold for valuation
+L0258,2026-12-01,Swathi Naidu,9999992644,Warangal,Meta Ads,100000,Converted,2026-12-07,Loan disbursed
+L0259,2026-12-02,Naresh Reddy,9999929593,Warangal,Offline Event,380000,Visit Scheduled,2026-12-02,Visit fixed
+L0260,2026-12-02,Suresh Naidu,9999955215,Kukatpally,Offline Event,305000,Contacted,2026-12-05,"Called, will visit this week"
+L0261,2026-12-02,Srinivas Rao,9999900676,Kukatpally,Meta Ads,125000,Converted,2026-12-04,"Disbursed, happy with rate"
+L0262,2026-12-02,Ramesh Rao,9999979327,Secunderabad,Google Ads,65000,Contacted,2026-12-05,"Called, will visit this week"
+L0263,2026-12-02,Suresh Goud,9999926218,Dilsukhnagar,Meta Ads,75000,Contacted,2026-12-07,Asked for documents list
+L0264,2026-12-02,Rahul Varma,9999929620,Warangal,Google Ads,80000,Visit Scheduled,2026-12-02,Coming with gold for valuation
+L0265,2026-12-03,Srinivas Sharma,9999943106,Secunderabad,Website,385000,Converted,2026-12-07,"Disbursed, happy with rate"
+L0266,2026-12-03,Suresh Sharma,9999997310,Dilsukhnagar,Meta Ads,150000,New,2026-12-04,
+L0267,2026-12-03,Bhavana Varma,9999977418,Ameerpet,Walk-in,265000,Visit Scheduled,2026-12-07,Visit fixed
+L0268,2026-12-03,Prakash Reddy,9999947743,Secunderabad,Google Ads,190000,Contacted,2026-12-07,"Called, will visit this week"
+L0269,2026-12-03,Swathi Patel,9999969380,Vijayawada,Meta Ads,265000,Converted,2026-12-03,"Disbursed, happy with rate"
+L0270,2026-12-03,Pooja Chowdary,9999941608,Vijayawada,Website,385000,Lost,2026-12-07,"Only enquiry, no need now"
+L0271,2026-12-03,Kavya Chowdary,9999922332,Vijayawada,Referral,45000,Visited,2026-12-07,Comparing with other lenders
+L0272,2026-12-03,Mahesh Sharma,9999951168,Vijayawada,Meta Ads,270000,Visit Scheduled,2026-12-07,Coming with gold for valuation
+L0273,2026-12-03,Rahul Patel,9999961622,Warangal,Offline Event,380000,Visit Scheduled,2026-12-03,Visit fixed
+L0274,2026-12-04,Harika Sharma,9999967997,Ameerpet,Google Ads,40000,Lost,2026-12-06,Went to competitor
+L0275,2026-12-04,Ramesh Reddy,9999965307,Kukatpally,Meta Ads,190000,Visited,2026-12-05,Comparing with other lenders
+L0276,2026-12-04,Madhavi Rao,9999932475,Dilsukhnagar,Meta Ads,190000,Contacted,2026-12-05,Asked for documents list
+L0277,2026-12-04,Venkat Varma,9999978508,Ameerpet,Walk-in,120000,Contacted,2026-12-06,"Called, will visit this week"
+L0278,2026-12-04,Ajay Reddy,9999923303,Warangal,Meta Ads,40000,Visit Scheduled,2026-12-06,Coming with gold for valuation
+L0279,2026-12-04,Swathi Chowdary,9999986103,Dilsukhnagar,Meta Ads,255000,Converted,2026-12-06,"Disbursed, happy with rate"
+L0280,2026-12-04,Swathi Kumar,9999941406,Kukatpally,Google Ads,50000,Lost,2026-12-06,Went to competitor
+L0281,2026-12-05,Venkat Sharma,9999968007,Vijayawada,Offline Event,100000,Contacted,2026-12-05,"Called, will visit this week"
+L0282,2026-12-05,Sravani Sharma,9999946657,Ameerpet,Walk-in,180000,Contacted,2026-12-06,"Called, will visit this week"
+L0283,2026-12-05,Ramesh Rao,9999908589,Vijayawada,Google Ads,200000,Visited,2026-12-05,Comparing with other lenders
+L0284,2026-12-05,Srinivas Goud,9999944432,Secunderabad,Walk-in,350000,New,2026-12-06,
+L0285,2026-12-05,Naveen Kumar,9999907446,Warangal,Offline Event,275000,Visit Scheduled,2026-12-05,Coming with gold for valuation
+L0286,2026-12-05,Naveen Naidu,9999987584,Warangal,Walk-in,125000,Converted,2026-12-05,Loan disbursed
+L0287,2026-12-05,Srinivas Patel,9999925135,Secunderabad,Meta Ads,160000,Contacted,2026-12-05,Asked for documents list
+L0288,2026-12-05,Naresh Sharma,9999971709,Dilsukhnagar,Google Ads,390000,Contacted,2026-12-05,"Called, will visit this week"
+L0289,2026-12-05,Ramesh Patel,9999946022,Kukatpally,Google Ads,145000,Visited,2026-12-07,Comparing with other lenders
+L0290,2026-12-06,Divya Rao,9999975250,Secunderabad,Website,20000,New,2026-12-06,"Interested, asked about interest rate"
+L0291,2026-12-06,Madhavi Rao,9999929666,Kukatpally,Meta Ads,290000,Contacted,2026-12-07,Asked for documents list
+L0292,2026-12-06,Swathi Reddy,9999958300,Ameerpet,Google Ads,175000,Contacted,2026-12-07,"Called, will visit this week"
+L0293,2026-12-06,Kavya Varma,9999989421,Dilsukhnagar,Walk-in,45000,New,2026-12-06,"Interested, asked about interest rate"
+L0294,2026-12-06,Sravani Patel,9999956257,Secunderabad,Offline Event,245000,Contacted,2026-12-06,"Called, will visit this week"
+L0295,2026-12-06,Pooja Kumar,9999930982,Secunderabad,Meta Ads,95000,New,2026-12-07,"Interested, asked about interest rate"
+L0296,2026-12-06,Srinivas Patel,9999990901,Ameerpet,Walk-in,30000,New,2026-12-06,
+L0297,2026-12-06,Kavya Patel,9999947230,Secunderabad,Walk-in,210000,New,2026-12-06,"Interested, asked about interest rate"
+L0298,2026-12-06,Sravani Kumar,9999961891,Vijayawada,Walk-in,200000,Contacted,2026-12-06,"Called, will visit this week"
+L0299,2026-12-06,Venkat Sharma,9999983564,Secunderabad,Referral,120000,New,2026-12-06,
+L0300,2026-12-06,Naveen Naidu,9999900119,Kukatpally,Google Ads,335000,Contacted,2026-12-06,"Called, will visit this week"
+L0301,2026-12-06,Kavya Sharma,9999937447,Warangal,Offline Event,50000,New,2026-12-06,
+L0302,2026-12-07,Naveen Varma,9999911002,Dilsukhnagar,Offline Event,125000,New,2026-12-07,"Interested, asked about interest rate"
+L0303,2026-12-07,Suresh Goud,9999952166,Secunderabad,Google Ads,310000,Contacted,2026-12-07,Asked for documents list
+L0304,2026-12-07,Divya Rao,9999920216,Vijayawada,Referral,395000,New,2026-12-07,"Interested, asked about interest rate"
+L0305,2026-12-07,Sravani Varma,9999959027,Vijayawada,Referral,330000,New,2026-12-07,
+L0306,2026-12-07,Srinivas Goud,9999908993,Secunderabad,Offline Event,235000,New,2026-12-07,
+L0307,2026-12-07,Swathi Varma,9999928900,Vijayawada,Google Ads,120000,New,2026-12-07,"Interested, asked about interest rate"
+L0308,2026-12-07,Naveen Naidu,9999954083,Kukatpally,Offline Event,370000,New,2026-12-07,"Interested, asked about interest rate"
+L0309,2026-12-07,Prakash Chowdary,9999917751,Kukatpally,Google Ads,335000,New,2026-12-07,
